@@ -2,7 +2,7 @@
 
 **Production-ready analytics API for the Xandeum PNode.**
 
-[![API Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](https://github.com/lucadavid075/pnode-aggregation-api)
+[![API Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](https://github.com/lucadavid075/pnode-aggregation-api)
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -74,6 +74,8 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 Visit: http://localhost:8000/docs
+
+![App Running Succesfully](/app_log.PNG)
 
 ---
 
